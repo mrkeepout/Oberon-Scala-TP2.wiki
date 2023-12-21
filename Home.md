@@ -48,16 +48,12 @@ Ex. do mesmo código corrigido com base na implementação atual:
 - Operadores ternários.
 - Enumeradores.
 
-## Adaptações para garantir o funcionamento
-
-Para garantir que ambos os códigos fossem executáveis, ao utilizar testes com as funções POW, SQR 
-
 ## Testes
 
 Para geração dos testes, nos baseamos em problemas clássicos da física e matemática, permitindo verificar mais facilmente o correto funcionamento da tradução, além de permitir flexibilidade em relação ao uso de tipagem de variáveis, estrutura de desvio (if) e estrutura de repetição (while).
 
 - Teste de OR, AND e negação lógica.
-- Teste condicional (if e elsif).
+- Teste condicional (if e else).
 - Teste de estruturas de repetição (While).
 - Testes aritméticos (Soma, multiplicação, subtração e divisão).
 
