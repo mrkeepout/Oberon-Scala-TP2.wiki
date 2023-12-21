@@ -55,3 +55,11 @@ Para geração dos testes, nos baseamos em problemas clássicos da física e mat
 - Teste de estruturas de repetição (While).
 - Testes aritméticos (Soma, multiplicação, subtração e divisão).
 
+## Correções realizadas na versão 12/2023
+- Refatoração na tradução do CCodeGen.scala
+  - Correção de bugs (break e indentação).
+  - Otimização de código 
+    - Alteração na utilização das listas (lista[0] -> lista.head).
+- Refatoração de 18 testes afetados por bugs no CCodeGen.scala
+- Corrigida a formatação de código em C.
+
