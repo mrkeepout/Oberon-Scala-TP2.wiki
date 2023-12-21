@@ -45,8 +45,6 @@ Ex. do mesmo código corrigido com base na implementação atual:
 
 - Switch Case.
 - For.
-- Operadores ternários.
-- Enumeradores.
 
 ## Testes
 
